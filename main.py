@@ -1,1 +1,1 @@
-from Pysides Import QtCore, QtGui, QtWidgets
+from Pysides import QtCore, QtGui, QtWidgets
